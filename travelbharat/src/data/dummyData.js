@@ -14,7 +14,7 @@ export const states = [
     name: 'Kerala',
     capital: 'Thiruvananthapuram',
     description: 'God\'s Own Country, famous for its backwaters, beaches, and lush greenery.',
-    image: 'https://images.unsplash.com/photo-1609766857041-ed402ea8069a?w=800',
+    image: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800',
     touristPlacesCount: 6
   },
   {
@@ -22,7 +22,7 @@ export const states = [
     name: 'Goa',
     capital: 'Panaji',
     description: 'India\'s beach paradise, known for its stunning beaches, nightlife, and Portuguese heritage.',
-    image: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
+    image: 'https://images.unsplash.com/photo-1560179406-1c6c60e0dc76?w=800',
     touristPlacesCount: 5
   },
   {
@@ -30,7 +30,7 @@ export const states = [
     name: 'Himachal Pradesh',
     capital: 'Shimla',
     description: 'The land of snow-capped mountains, adventure sports, and serene hill stations.',
-    image: 'https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800',
+    image: 'https://images.unsplash.com/photo-1607836046730-3317bd58a31b?w=800',
     touristPlacesCount: 7
   },
   {
@@ -38,7 +38,7 @@ export const states = [
     name: 'Uttarakhand',
     capital: 'Dehradun',
     description: 'The Land of Gods, home to sacred pilgrimage sites and pristine natural beauty.',
-    image: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=800',
+    image: 'https://images.unsplash.com/photo-1612438214708-f428a707dd4e?w=800',
     touristPlacesCount: 6
   },
   {
@@ -46,7 +46,7 @@ export const states = [
     name: 'Maharashtra',
     capital: 'Mumbai',
     description: 'Home to Bollywood, ancient caves, and the majestic Ajanta-Ellora paintings.',
-    image: 'https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=800',
+    image: 'https://images.unsplash.com/photo-1663089554801-4562b8ea5388?w=800',
     touristPlacesCount: 7
   },
   {
@@ -54,7 +54,7 @@ export const states = [
     name: 'Tamil Nadu',
     capital: 'Chennai',
     description: 'Known for its magnificent temples, classical dance, and rich Dravidian culture.',
-    image: 'https://images.unsplash.com/photo-1605218427306-022ba6b5d31e?w=800',
+    image: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800',
     touristPlacesCount: 6
   },
   {
@@ -78,7 +78,7 @@ export const states = [
     name: 'Karnataka',
     capital: 'Bengaluru',
     description: 'Known for IT hub, ancient temples, coffee plantations, and heritage sites.',
-    image: 'https://images.unsplash.com/photo-1590736969955-71cc94901144?w=800',
+    image: 'https://images.unsplash.com/photo-1569571665379-f952b753ccc7?w=800',
     touristPlacesCount: 2
   },
   {
@@ -86,7 +86,7 @@ export const states = [
     name: 'Jammu & Kashmir',
     capital: 'Srinagar',
     description: 'Paradise on Earth with stunning valleys, lakes, and snow-capped mountains.',
-    image: 'https://images.unsplash.com/photo-1548685913-fe6678b0f5d5?w=800',
+    image: 'https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=800',
     touristPlacesCount: 1
   },
   {
@@ -94,7 +94,7 @@ export const states = [
     name: 'Andaman & Nicobar',
     capital: 'Port Blair',
     description: 'Tropical islands with pristine beaches, coral reefs, and marine life.',
-    image: 'https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=800',
+    image: 'https://images.unsplash.com/photo-1579376254079-3a86c6cd6869?w=800',
     touristPlacesCount: 1
   },
   {
@@ -102,7 +102,7 @@ export const states = [
     name: 'Sikkim',
     capital: 'Gangtok',
     description: 'Himalayan state with monasteries, lakes, and stunning mountain views.',
-    image: 'https://images.unsplash.com/photo-1605649487212-47bdab064df7?w=800',
+    image: 'https://images.unsplash.com/photo-1573398643956-2b9e6ade3456?w=800',
     touristPlacesCount: 1
   },
   {
@@ -110,7 +110,7 @@ export const states = [
     name: 'West Bengal',
     capital: 'Kolkata',
     description: 'Cultural hub with colonial architecture, beaches, and mangrove forests.',
-    image: 'https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=800',
+    image: 'https://images.unsplash.com/photo-1626198226928-617fc6c6203e?w=800',
     touristPlacesCount: 2
   },
   {
@@ -118,7 +118,7 @@ export const states = [
     name: 'Madhya Pradesh',
     capital: 'Bhopal',
     description: 'The Heart of India, known for temples, forts, and wildlife sanctuaries.',
-    image: 'https://images.unsplash.com/photo-1609766857041-ed402ea8069a?w=800',
+    image: 'https://images.unsplash.com/photo-1638814175187-b7fbc1a1e46e?w=800',
     touristPlacesCount: 1
   },
   {
@@ -126,7 +126,7 @@ export const states = [
     name: 'Punjab',
     capital: 'Chandigarh',
     description: 'Land of five rivers, known for Golden Temple, agriculture, and vibrant culture.',
-    image: 'https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800',
+    image: 'https://plus.unsplash.com/premium_photo-1697730324062-c012bc98eb13?w=800',
     touristPlacesCount: 1
   },
   {
@@ -134,7 +134,7 @@ export const states = [
     name: 'Puducherry',
     capital: 'Pondicherry',
     description: 'French colonial influence with serene beaches and spiritual ashrams.',
-    image: 'https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=800',
+    image: 'https://images.unsplash.com/photo-1573011708674-8e127b99e490?w=800',
     touristPlacesCount: 1
   },
   {
@@ -142,7 +142,7 @@ export const states = [
     name: 'Gujarat',
     capital: 'Gandhinagar',
     description: 'Known for the Rann of Kutch, Gir lions, and rich cultural heritage.',
-    image: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?w=800',
+    image: 'https://images.unsplash.com/photo-1642841819300-20ed449c02a1?w=800',
     touristPlacesCount: 1
   }
 ]
@@ -218,6 +218,14 @@ export const touristPlaces = [
     entryFee: '₹200 (Indians), ₹700 (Foreigners)',
     timings: '9:30 AM - 5:00 PM',
     image: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?w=800',
+    gallery: [
+      "https://images.unsplash.com/photo-1599661046289-e31897846e41?w=800",
+      "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=800",
+      "https://images.unsplash.com/photo-1721572321878-46fbef2e4bbd?w=800",
+      "https://images.unsplash.com/photo-1648217516771-74a081268aac?w=800",
+      "https://images.unsplash.com/photo-1618128587777-c472aa97d836?w=800",
+      "https://plus.unsplash.com/premium_photo-1697730309688-cc2a3a573494?w=800"
+    ],
     nearbyAttractions: ['Hawa Mahal', 'Jantar Mantar', 'Albert Hall Museum'],
     rating: 4.7
   },
@@ -231,7 +239,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: '₹150 (Indians), ₹450 (Foreigners)',
     timings: '9:00 AM - 6:00 PM',
-    image: 'https://images.unsplash.com/photo-1590736969955-71cc94901144?w=800',
+    image: 'https://images.unsplash.com/photo-1732022648903-737e66c18b08?w=800',
     nearbyAttractions: ['Patwon Ki Haveli', 'Sam Sand Dunes', 'Gadisar Lake'],
     rating: 4.8
   },
@@ -245,7 +253,7 @@ export const touristPlaces = [
     bestTime: 'September to March',
     entryFee: 'Varies by houseboat package',
     timings: '24/7 (Houseboat stays)',
-    image: 'https://images.unsplash.com/photo-1609766857041-ed402ea8069a?w=800',
+    image: 'https://plus.unsplash.com/premium_photo-1697729432049-caca66a1dab6?w=800',
     nearbyAttractions: ['Kumarakom Bird Sanctuary', 'Marari Beach', 'Pathiramanal Island'],
     rating: 4.8
   },
@@ -259,7 +267,7 @@ export const touristPlaces = [
     bestTime: 'September to May',
     entryFee: 'Free',
     timings: '6:00 AM - 6:00 PM',
-    image: 'https://images.unsplash.com/photo-1605218427306-022ba6b5d31e?w=800',
+    image: 'https://plus.unsplash.com/premium_photo-1697730334419-fba83fe143b7?w=800',
     nearbyAttractions: ['Eravikulam National Park', 'Tea Museum', 'Mattupetty Dam'],
     rating: 4.7
   },
@@ -287,7 +295,7 @@ export const touristPlaces = [
     bestTime: 'November to February',
     entryFee: 'Free',
     timings: '24/7',
-    image: 'https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=800',
+    image: 'https://images.unsplash.com/photo-1682743710558-b338ba285925?w=800',
     nearbyAttractions: ['Calangute Beach', 'Anjuna Beach', 'Club Cubana'],
     rating: 4.6
   },
@@ -315,7 +323,7 @@ export const touristPlaces = [
     bestTime: 'May to October',
     entryFee: '₹550 (Permit fee)',
     timings: '6:00 AM - 2:00 PM',
-    image: 'https://images.unsplash.com/photo-1548685913-fe6678b0f5d5?w=800',
+    image: 'https://images.unsplash.com/photo-1651955670895-9aa2e9243b66?w=800',
     nearbyAttractions: ['Manali', 'Solang Valley', 'Kullu Valley'],
     rating: 4.8
   },
@@ -329,7 +337,7 @@ export const touristPlaces = [
     bestTime: 'February to May, September to November',
     entryFee: 'Free',
     timings: '24/7',
-    image: 'https://images.unsplash.com/photo-1590418968794-473a2c3d3d5e?w=800',
+    image: 'https://plus.unsplash.com/premium_photo-1697729439457-85d4b9d3a2cb?w=800',
     nearbyAttractions: ['Haridwar', 'Neelkanth Mahadev Temple', 'Beatles Ashram'],
     rating: 4.6
   },
@@ -343,7 +351,7 @@ export const touristPlaces = [
     bestTime: 'March to June, September to November',
     entryFee: 'Free',
     timings: '24/7',
-    image: 'https://images.unsplash.com/photo-1629196914375-f7e48f477b6d?w=800',
+    image: 'https://images.unsplash.com/photo-1610715936287-6c2ad208cdbf?w=800',
     nearbyAttractions: ['Naini Lake', 'Naina Devi Temple', 'Mall Road'],
     rating: 4.5
   },
@@ -357,7 +365,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: '₹40 (Indians), ₹600 (Foreigners)',
     timings: '9:00 AM - 5:00 PM (Closed on Mondays)',
-    image: 'https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=800',
+    image: 'https://plus.unsplash.com/premium_photo-1697729588019-20a1f5a325d1?w=800',
     nearbyAttractions: ['Ellora Caves', 'Daulatabad Fort', 'Bibi Ka Maqbara'],
     rating: 4.8
   },
@@ -371,7 +379,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: '₹40 (Indians), ₹600 (Foreigners)',
     timings: '9:00 AM - 5:30 PM (Closed on Tuesdays)',
-    image: 'https://images.unsplash.com/photo-1605649487212-47bdab064df7?w=800',
+    image: 'https://images.unsplash.com/photo-1701430662581-fbda7edaa84a?w=800',
     nearbyAttractions: ['Ajanta Caves', 'Daulatabad Fort', 'Grishneshwar Temple'],
     rating: 4.9
   },
@@ -385,7 +393,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: 'Free',
     timings: '5:00 AM - 12:30 PM, 4:00 PM - 9:30 PM',
-    image: 'https://images.unsplash.com/photo-1605218427306-022ba6b5d31e?w=800',
+    image: 'https://images.unsplash.com/photo-1572146462570-2129a547e6dd?w=800',
     nearbyAttractions: ['Thirumalai Nayak Palace', 'Gandhi Museum', 'Koodal Azhagar Temple'],
     rating: 4.8
   },
@@ -399,7 +407,7 @@ export const touristPlaces = [
     bestTime: 'November to February',
     entryFee: '₹40 (Indians), ₹600 (Foreigners)',
     timings: '6:00 AM - 6:00 PM',
-    image: 'https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=800',
+    image: 'https://images.unsplash.com/photo-1717417925229-600a68f75cab?w=800',
     nearbyAttractions: ['Crocodile Bank', 'Covelong Beach', 'DakshinaChitra'],
     rating: 4.6
   },
@@ -413,7 +421,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: '₹35 (Indians), ₹500 (Foreigners)',
     timings: '9:30 AM - 4:30 PM (Closed on Mondays)',
-    image: 'https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800',
+    image: 'https://plus.unsplash.com/premium_photo-1661919589683-f11880119fb7?w=800',
     nearbyAttractions: ['Jama Masjid', 'Chandni Chowk', 'India Gate'],
     rating: 4.7
   },
@@ -427,7 +435,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: '₹35 (Indians), ₹550 (Foreigners)',
     timings: '7:00 AM - 5:00 PM',
-    image: 'https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800',
+    image: 'https://images.unsplash.com/photo-1748500192752-6f3f441c2a51?w=800',
     nearbyAttractions: ['Iron Pillar', 'Lotus Temple', 'Humayun\'s Tomb'],
     rating: 4.6
   },
@@ -455,7 +463,7 @@ export const touristPlaces = [
     bestTime: 'September to March',
     entryFee: '₹450 (Indians), ₹800 (Foreigners)',
     timings: '6:00 AM - 6:00 PM',
-    image: 'https://images.unsplash.com/photo-1609766857041-ed402ea8069a?w=800',
+    image: 'https://images.unsplash.com/photo-1675267149427-5d2caacc01fc?w=800',
     nearbyAttractions: ['Kumily', 'Mangala Devi Temple', 'Spice Plantations'],
     rating: 4.6
   },
@@ -483,7 +491,7 @@ export const touristPlaces = [
     bestTime: 'July to September',
     entryFee: '₹150 (Indians), ₹600 (Foreigners)',
     timings: '7:00 AM - 2:00 PM',
-    image: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=800',
+    image: 'https://images.unsplash.com/photo-1513010072333-792fcc02ee7d?w=800',
     nearbyAttractions: ['Hemkund Sahib', 'Ghangaria', 'Nanda Devi National Park'],
     rating: 4.8
   },
@@ -497,7 +505,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: 'Free',
     timings: '24/7',
-    image: 'https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=800',
+    image: 'https://images.unsplash.com/photo-1580581096469-8afb38d3dbd5?w=800',
     nearbyAttractions: ['Elephanta Caves', 'Marine Drive', 'Colaba Causeway'],
     rating: 4.5
   },
@@ -511,7 +519,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: 'Free',
     timings: '6:00 AM - 8:30 PM',
-    image: 'https://images.unsplash.com/photo-1605218427306-022ba6b5d31e?w=800',
+    image: 'https://images.unsplash.com/photo-1686310894901-d326b8722c13?w=800',
     nearbyAttractions: ['Thanjavur Palace', 'Saraswathi Mahal Library', 'Airavatesvara Temple'],
     rating: 4.8
   },
@@ -553,7 +561,7 @@ export const touristPlaces = [
     bestTime: 'November to June',
     entryFee: '₹1750 (Indian), ₹3500 (Foreigner) per safari',
     timings: '6:00 AM - 10:00 AM, 2:00 PM - 6:00 PM',
-    image: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=800',
+    image: 'https://plus.unsplash.com/premium_photo-1661817083646-cf3a6f24f040?w=800',
     nearbyAttractions: ['Corbett Museum', 'Garjia Temple', 'Sitabani Forest Reserve'],
     rating: 4.7
   },
@@ -567,7 +575,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: '₹200 (Indians), ₹700 (Foreigners)',
     timings: '9:00 AM - 4:30 PM',
-    image: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?w=800',
+    image: 'https://images.unsplash.com/photo-1650530777057-3a7dbc24bf6c?w=800',
     nearbyAttractions: ['City Palace', 'Jantar Mantar', 'Albert Hall Museum'],
     rating: 4.6
   },
@@ -581,7 +589,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: 'Free',
     timings: '24/7',
-    image: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=800',
+    image: 'https://images.unsplash.com/photo-1706186839147-0d708602587b?w=800',
     nearbyAttractions: ['Kashi Vishwanath Temple', 'Sarnath', 'Ramnagar Fort'],
     rating: 4.8
   },
@@ -595,7 +603,7 @@ export const touristPlaces = [
     bestTime: 'November to February',
     entryFee: '₹40 (Indians), ₹600 (Foreigners)',
     timings: '9:00 AM - 5:00 PM (Closed on Mondays)',
-    image: 'https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=800',
+    image: 'https://plus.unsplash.com/premium_photo-1697729588485-6c238cf3ab2f?w=800',
     nearbyAttractions: ['Gateway of India', 'Marine Drive', 'Prince of Wales Museum'],
     rating: 4.7
   },
@@ -609,7 +617,7 @@ export const touristPlaces = [
     bestTime: 'September to March',
     entryFee: 'Varies by houseboat package',
     timings: '24/7 (Houseboat stays)',
-    image: 'https://images.unsplash.com/photo-1609766857041-ed402ea8069a?w=800',
+    image: 'https://images.unsplash.com/photo-1652460816777-a58bf8ed1f08?w=800',
     nearbyAttractions: ['Vembanad Lake', 'Kumarakom Bird Sanctuary', 'Aruvikkuzhi Waterfall'],
     rating: 4.7
   },
@@ -623,7 +631,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: 'Free',
     timings: '24/7',
-    image: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?w=800',
+    image: 'https://plus.unsplash.com/premium_photo-1661964079694-ccfaf7dc8028?w=800',
     nearbyAttractions: ['City Palace', 'Jag Mandir', 'Lake Palace'],
     rating: 4.8
   },
@@ -637,7 +645,7 @@ export const touristPlaces = [
     bestTime: 'October to April',
     entryFee: 'Free',
     timings: '24/7',
-    image: 'https://images.unsplash.com/photo-1605218427306-022ba6b5d31e?w=800',
+    image: 'https://images.unsplash.com/photo-1694011772133-dc4b3ff3f24f?w=800',
     nearbyAttractions: ['Abbey Falls', 'Dubare Elephant Camp', 'Talacauvery'],
     rating: 4.7
   },
@@ -679,7 +687,7 @@ export const touristPlaces = [
     bestTime: 'March to June, September to November',
     entryFee: 'Free',
     timings: '24/7',
-    image: 'https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800',
+    image: 'http://plus.unsplash.com/premium_photo-1697730400710-9e565f54869e?w=800',
     nearbyAttractions: ['Nathula Pass', 'Tsomgo Lake', 'Rumtek Monastery'],
     rating: 4.7
   },
@@ -693,7 +701,7 @@ export const touristPlaces = [
     bestTime: 'March to June, September to November',
     entryFee: 'Free',
     timings: '24/7',
-    image: 'https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800',
+    image: 'https://images.unsplash.com/photo-1622308644420-b20142dc993c?w=800',
     nearbyAttractions: ['Tiger Hill', 'Batasia Loop', 'Peace Pagoda'],
     rating: 4.6
   },
@@ -707,7 +715,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: '₹40 (Indians), ₹600 (Foreigners)',
     timings: '8:00 AM - 6:00 PM',
-    image: 'https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=800',
+    image: 'https://images.unsplash.com/photo-1606298855672-3efb63017be8?w=800',
     nearbyAttractions: ['Panna National Park', 'Raneh Falls', 'Pandav Falls'],
     rating: 4.7
   },
@@ -721,7 +729,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: 'Free',
     timings: '24/7',
-    image: 'https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800',
+    image: 'https://images.unsplash.com/photo-1599840309126-7ece88628ded?w=800',
     nearbyAttractions: ['Jallianwala Bagh', 'Wagah Border', 'Durgiana Temple'],
     rating: 4.9
   },
@@ -749,7 +757,7 @@ export const touristPlaces = [
     bestTime: 'June to September',
     entryFee: 'Varies by treatment package',
     timings: '24/7',
-    image: 'https://images.unsplash.com/photo-1609766857041-ed402ea8069a?w=800',
+    image: 'https://images.unsplash.com/photo-1685677260082-dbec4b1303ee?w=800',
     nearbyAttractions: ['Backwaters', 'Tea Plantations', 'Spice Gardens'],
     rating: 4.7
   },
@@ -763,7 +771,7 @@ export const touristPlaces = [
     bestTime: 'September to March',
     entryFee: '₹1500 (Indians), ₹3000 (Foreigners)',
     timings: '6:00 AM - 6:00 PM',
-    image: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=800',
+    image: 'https://plus.unsplash.com/premium_photo-1719955783013-218981c48c89?w=800',
     nearbyAttractions: ['Sajnekhali Watch Tower', 'Dobanki Watch Tower', 'Netidhopani Watch Tower'],
     rating: 4.6
   },
@@ -777,7 +785,7 @@ export const touristPlaces = [
     bestTime: 'October to March',
     entryFee: 'Free',
     timings: '24/7',
-    image: 'https://images.unsplash.com/photo-1605218427306-022ba6b5d31e?w=800',
+    image: 'https://images.unsplash.com/photo-1722934804353-0d9f6a55ab5e?w=800',
     nearbyAttractions: ['Virupaksha Temple', 'Vittala Temple', 'Matanga Hill'],
     rating: 4.8
   },
@@ -791,7 +799,7 @@ export const touristPlaces = [
     bestTime: 'November to February',
     entryFee: '₹100 (Per person)',
     timings: '24/7 during Rann Utsav',
-    image: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?w=800',
+    image: 'https://images.unsplash.com/photo-1670406312373-6d4d1776e4aa?w=800',
     nearbyAttractions: ['Kutch Museum', 'Aina Mahal', 'Mandvi Beach'],
     rating: 4.7
   }
@@ -825,7 +833,7 @@ export const getCategoryById = (categoryId) => {
 // Helper function to search tourist places
 export const searchPlaces = (query) => {
   const lowerQuery = query.toLowerCase()
-  return touristPlaces.filter(place => 
+  return touristPlaces.filter(place =>
     place.name.toLowerCase().includes(lowerQuery) ||
     place.city.toLowerCase().includes(lowerQuery) ||
     place.state.toLowerCase().includes(lowerQuery) ||

@@ -79,19 +79,19 @@ const TouristPlace = () => {
             </div>
 
             {/* Gallery Section */}
-            <div className="bg-white rounded-xl shadow-md p-8">
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Gallery</h2>
-              <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-                {[1, 2, 3, 4, 5, 6].map((item) => (
-                  <div key={item} className="aspect-square rounded-lg overflow-hidden bg-gray-200">
-                    <img
-                      src={`https://images.unsplash.com/photo-${1564507592333 + item * 1000}?w=400`}
-                      alt={`${place.name} ${item}`}
-                      className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
-                    />
-                  </div>
-                ))}
-              </div>
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+              {place.gallery?.map((image, index) => (
+                <div
+                  key={index}
+                  className="aspect-square rounded-lg overflow-hidden bg-gray-200"
+                >
+                  <img
+                    src={image}
+                    alt={`${place.name} ${index + 1}`}
+                    className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
+                  />
+                </div>
+              ))}
             </div>
           </div>
 
@@ -100,7 +100,7 @@ const TouristPlace = () => {
             {/* Quick Info Card */}
             <div className="bg-white rounded-xl shadow-md p-6">
               <h3 className="text-xl font-bold text-gray-900 mb-4">Quick Information</h3>
-              
+
               <div className="space-y-4">
                 <div className="flex items-start gap-3">
                   <div className="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
