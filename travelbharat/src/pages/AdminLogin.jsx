@@ -19,7 +19,7 @@ const AdminLogin = () => {
 
     if (email === 'admin@travelbharat.com' && password === 'admin123') {
       // Successful login (in real app, would set auth token)
-      navigate('/')
+      navigate('/admin/dashboard')
     } else {
       setError('Invalid credentials. Please try again.')
     }

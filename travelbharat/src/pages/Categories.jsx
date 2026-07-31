@@ -2,19 +2,21 @@ import { useState, useEffect, useRef } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import CategoryCard from '../components/CategoryCard'
 import TouristCard from '../components/TouristCard'
-import { categories, touristPlaces, getPlacesByCategory } from '../data/dummyData'
+import { categories, getPlacesByCategory } from '../data/dummyData'
+import { getTouristPlaces } from '../data/dataManager'
 
 const Categories = () => {
   const [searchParams] = useSearchParams()
   const [selectedCategory, setSelectedCategory] = useState(null)
   const [filteredPlaces, setFilteredPlaces] = useState([])
   const resultsRef = useRef(null)
+  const touristPlaces = getTouristPlaces()
 
   useEffect(() => {
     const categoryParam = searchParams.get('category')
     if (categoryParam) {
       setSelectedCategory(categoryParam)
-      setFilteredPlaces(getPlacesByCategory(categoryParam))
+      setFilteredPlaces(getPlacesByCategory(categoryParam, touristPlaces))
       setTimeout(() => {
         resultsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
       }, 100)
@@ -22,11 +24,11 @@ const Categories = () => {
       setSelectedCategory(null)
       setFilteredPlaces([])
     }
-  }, [searchParams])
+  }, [searchParams, touristPlaces])
 
   const handleCategoryClick = (categoryId) => {
     setSelectedCategory(categoryId)
-    setFilteredPlaces(getPlacesByCategory(categoryId))
+    setFilteredPlaces(getPlacesByCategory(categoryId, touristPlaces))
     setTimeout(() => {
       resultsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
     }, 100)

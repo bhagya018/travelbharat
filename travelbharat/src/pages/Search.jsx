@@ -1,13 +1,15 @@
 import { useState, useEffect } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import TouristCard from '../components/TouristCard'
-import { touristPlaces, searchPlaces } from '../data/dummyData'
+import { searchPlaces } from '../data/dummyData'
+import { getTouristPlaces } from '../data/dataManager'
 
 const Search = () => {
   const [searchParams] = useSearchParams()
   const [searchQuery, setSearchQuery] = useState('')
   const [filteredResults, setFilteredResults] = useState([])
   const [hasSearched, setHasSearched] = useState(false)
+  const touristPlaces = getTouristPlaces()
 
   useEffect(() => {
     const queryParam = searchParams.get('q')
@@ -15,12 +17,12 @@ const Search = () => {
       setSearchQuery(queryParam)
       handleSearch(queryParam)
     }
-  }, [searchParams])
+  }, [searchParams, touristPlaces])
 
   const handleSearch = (query) => {
     const trimmedQuery = query.trim()
     if (trimmedQuery) {
-      const results = searchPlaces(trimmedQuery)
+      const results = searchPlaces(trimmedQuery, touristPlaces)
       setFilteredResults(results)
       setHasSearched(true)
     } else {
@@ -28,6 +30,14 @@ const Search = () => {
       setHasSearched(false)
     }
   }
+
+  useEffect(() => {
+    const queryParam = searchParams.get('q')
+    if (queryParam) {
+      setSearchQuery(queryParam)
+      handleSearch(queryParam)
+    }
+  }, [searchParams, touristPlaces])
 
   const handleSubmit = (e) => {
     e.preventDefault()

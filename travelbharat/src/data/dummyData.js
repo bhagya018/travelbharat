@@ -806,18 +806,18 @@ export const touristPlaces = [
 ]
 
 // Helper function to get tourist places by state
-export const getPlacesByState = (stateId) => {
-  return touristPlaces.filter(place => place.state === stateId)
+export const getPlacesByState = (stateId, places = touristPlaces) => {
+  return places.filter(place => place.state === stateId)
 }
 
 // Helper function to get tourist places by category
-export const getPlacesByCategory = (categoryId) => {
-  return touristPlaces.filter(place => place.category === categoryId)
+export const getPlacesByCategory = (categoryId, places = touristPlaces) => {
+  return places.filter(place => place.category === categoryId)
 }
 
 // Helper function to get tourist place by ID
-export const getPlaceById = (placeId) => {
-  return touristPlaces.find(place => place.id === placeId)
+export const getPlaceById = (placeId, places = touristPlaces) => {
+  return places.find(place => place.id === placeId)
 }
 
 // Helper function to get state by ID
@@ -831,9 +831,9 @@ export const getCategoryById = (categoryId) => {
 }
 
 // Helper function to search tourist places
-export const searchPlaces = (query) => {
+export const searchPlaces = (query, places = touristPlaces) => {
   const lowerQuery = query.toLowerCase()
-  return touristPlaces.filter(place =>
+  return places.filter(place =>
     place.name.toLowerCase().includes(lowerQuery) ||
     place.city.toLowerCase().includes(lowerQuery) ||
     place.state.toLowerCase().includes(lowerQuery) ||

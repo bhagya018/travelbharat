@@ -1,11 +1,13 @@
 import { useParams, Link } from 'react-router-dom'
 import TouristCard from '../components/TouristCard'
 import { getStateById, getPlacesByState } from '../data/dummyData'
+import { getTouristPlaces } from '../data/dataManager'
 
 const StateDetails = () => {
   const { id } = useParams()
   const state = getStateById(id)
-  const touristPlaces = getPlacesByState(id)
+  const allPlaces = getTouristPlaces()
+  const touristPlaces = getPlacesByState(id, allPlaces)
 
   if (!state) {
     return (

@@ -4,7 +4,8 @@ import CategoryCard from '../components/CategoryCard'
 import TouristCard from '../components/TouristCard'
 import { Link } from 'react-router-dom'
 import { useNavigate } from 'react-router-dom'
-import { states, categories, touristPlaces } from '../data/dummyData'
+import { states, categories } from '../data/dummyData'
+import { getTouristPlaces } from '../data/dataManager'
 
 const Home = () => {
   const navigate = useNavigate()
@@ -15,7 +16,8 @@ const Home = () => {
   // Get all categories
   const allCategories = categories
   
-  // Get featured tourist places (first 4)
+  // Get featured tourist places (first 4) - from localStorage
+  const touristPlaces = getTouristPlaces()
   const featuredPlaces = touristPlaces.slice(0, 4)
 
   const handleCategoryClick = (categoryId) => {
