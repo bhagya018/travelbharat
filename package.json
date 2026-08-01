@@ -1,9 +1,0 @@
-{
-  "name": "travelbharat-root",
-  "private": true,
-  "scripts": {
-    "dev": "npm --prefix travelbharat run dev",
-    "build": "npm --prefix travelbharat run build",
-    "preview": "npm --prefix travelbharat run preview"
-  }
-}
